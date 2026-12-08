@@ -38,6 +38,11 @@ export default async function FinancePage({
     <main>
       <h1>Financeiro — {month.key}</h1>
       <p>
+        <a href={`/api/financeiro/exportar?mes=${month.key}`} download>
+          Exportar CSV
+        </a>
+      </p>
+      <p>
         Recebido: <strong>{formatBRL(received)}</strong> · Pendente: <strong>{formatBRL(pending)}</strong>
       </p>
       <h2>Por forma de pagamento</h2>
